@@ -2,7 +2,7 @@
 
 [![license](https://img.shields.io/badge/license-MIT-c8ccd2)](LICENSE) [![node](https://img.shields.io/badge/node-%E2%89%A5%2024-c8ccd2)](.node-version) [![dependencies](https://img.shields.io/badge/dependencies-0-c8ccd2)](package.json)
 
-**[qbitl1.net](https://qbitl1.net)** · [Docs](https://qbitl1.net/docs) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
+**[qbitl1.net](https://qbitl1.net)** · [Docs](https://qbitl1.net/docs) · [X](https://x.com/QBITL1Chain) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
 [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
